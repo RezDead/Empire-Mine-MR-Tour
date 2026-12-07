@@ -1119,5 +1119,6 @@ MonoBehaviour:
   title: {fileID: 8938002626983748700}
   body: {fileID: 1950792361787695577}
   contButton: {fileID: 2365487663078191323}
-  startTitleText: 
-  startBodyText: 
+  titleText: 
+  bodyText: 
+  locationData: {fileID: 11400000, guid: 8bd2e38453487ec4d9aa482ddadc1b23, type: 2}

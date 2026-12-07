@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9394ac1ad0b909141a52b5837b8c1659, type: 3}
+  m_Name: D_LocationInfo
+  m_EditorClassIdentifier: Assembly-CSharp::_Data.LocationInfo
+  locations:
+  - title: Mine Entrance
+    body: "Grass Valley\u2019s geography is a huge contributing factor to why gold deposits were so prevalent in the area. Gold was found in quartz veins, extremely deep underground. Granite bodies, or plutons, when molten magma rock slowly cooled underneath the surface. During the final stages of cooling, the leftover liquids with dissolved silica and gold pushed their way into fractures, shear zones, and fault lines of older rocks, then hardened, which formed the solid veins of gold within the quartz. While those actions all occurred under the surface, they were later uplifted and disclosed by tectonic movement. "
+  - title: Secret Room
+    body: "\u201C\u2018hardrock\u2019\u201D mining methods, in which men in buckets were lowered into deep shafts (coyote holes) resembling water wells to chip and drill through the rock. After filling the drill holes with black powder, they detonated it, loaded the blasted rock into ore cars, and took it to the mine headframe for primary crushing.\u201D However, the mine adopted a more efficient technique in 1905 involving a popular poison, Cyanide, to dissolve the gold while it was embedded into the quartz. This method is still commonly used today.   "
+  - title: Mine Office
+    body: 'Mules were a huge part of gold transportation in and out of the mines. This method is why the Empire Mine gained a reputation for being one of the most efficient gold mines in the U.S. When working, mules would live in underground stables until they became too old to work. '
+  - title: Blacksmith
+    body: "Blacksmiths would work for eight to ten hours a day, six days a week, and were crucial to the mine\u2019s success. At one time, five smiths worked in the shop, producing tools, candle holders and other devices that were necessary for miners while working. One smith worked underground in the mine, shoeing the mules. "
+  - title: Machine Shop
+    body: The Machine shop housed equipment used for powering a Pelton Water Wheel, where operations and lights would get their energy. The leather belts, ceiling-mounted shafts, and wheels are still in place from when they circulated equipment in 1886.
+  - title: Bourn Cottage
+    body: "The Empire Cottage, located at Empire Mine State Historic Park in Grass Valley, was built in the late 1890s as the California residence of William Bourn Jr., owner of the Empire Mine, and his family. Designed in the English cottage style, the home provided an elegant retreat overlooking the mine property and reflected the wealth generated during the region\u2019s gold-mining era. Its distinctive architecture, landscaped grounds, and preserved furnishings offer a glimpse into the lives of the mine\u2019s wealthy owners, providing a striking contrast to the difficult and dangerous work performed by miners underground."

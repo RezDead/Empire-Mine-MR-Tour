@@ -90,8 +90,7 @@ namespace _Scripts
                 return;
             }
             
-            infoDisplay.SetTitle(trackable.MarkerPayloadString);
-            infoDisplay.SetBody(trackable.transform.ToString());
+            infoDisplay.UpdateInformationDisplay(trackable.MarkerPayloadString);
         }
 
         private static void OnTrackableRemoved(MRUKTrackable trackable)

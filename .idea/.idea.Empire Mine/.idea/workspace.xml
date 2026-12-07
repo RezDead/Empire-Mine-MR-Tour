@@ -11,20 +11,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="16bdc913-0e60-4b67-a2cf-815ac36d7b44" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/.idea.Empire Mine/.idea/projectSettingsUpdater.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/.idea.Empire Mine/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Empire Mine/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Empire Mine/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/InputSystem_Actions.inputactions" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/InputSystem_Actions.inputactions" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Settings/Build Profiles/Meta Quest.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Settings/Build Profiles/Meta Quest.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/UI Toolkit/PanelSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/UI Toolkit/PanelSettings.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/_Prefabs/InfoDisplay.prefab" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/_Prefabs/InfoDisplay.prefab.meta" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/_Scripts/QRManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Scripts/QRManager.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/_UI/InfoDisplayHandler.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_UI/StatusDisplay.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/_UI/InfoDisplayHandler.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_UI/StatusDisplay.cs.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/_UI/InformationDisplay.uxml" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_UI/InformationDisplay.uxml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_UI/InformationDisplay.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_UI/InformationDisplay.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -49,97 +38,98 @@
     <commands />
     <urls />
   </component>
+  <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="3.543576E-317" />
-      <entry key="S2" value="7.71619272071269E-80" />
-      <entry key="S5" value="2.3648701818694406E-32" />
-      <entry key="S10" value="2.0448238380984046E-16" />
-      <entry key="S30" value="1.3150502565425053E-5" />
-      <entry key="S60" value="0.007150976655652397" />
-      <entry key="M2" value="0.1685659389225906" />
-      <entry key="M5" value="1.1352009141176436" />
-      <entry key="M10" value="2.877378450795634" />
-      <entry key="M15" value="6.296081870383404" />
-      <entry key="M30" value="24.098249512088582" />
-      <entry key="H1" value="62.349885049612325" />
-      <entry key="H2" value="118.69753280924243" />
-      <entry key="H4" value="178.99625916900084" />
-      <entry key="D1" value="268.8759345394756" />
-      <entry key="W1" value="290.2230828605155" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000000000115" />
+      <entry key="S2" value="1.0003949167468478" />
+      <entry key="S5" value="1.0878638052287395" />
+      <entry key="S10" value="1.8893799299078435" />
+      <entry key="S30" value="9.245383690862942" />
+      <entry key="S60" value="20.326395732775453" />
+      <entry key="M2" value="35.72644816315106" />
+      <entry key="M5" value="59.36918198692034" />
+      <entry key="M10" value="77.68763548664096" />
+      <entry key="M15" value="88.98040683028643" />
+      <entry key="M30" value="113.784951503421" />
+      <entry key="H1" value="155.5037628541394" />
+      <entry key="H2" value="217.87552450838828" />
+      <entry key="H4" value="287.23352905941067" />
+      <entry key="D1" value="395.0455320731986" />
+      <entry key="W1" value="421.32581962129524" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0" />
-      <entry key="S60" value="1.0000000000000002" />
-      <entry key="M2" value="1.0000000213475864" />
-      <entry key="M5" value="1.0022514961816564" />
-      <entry key="M10" value="1.1235922430316547" />
-      <entry key="M15" value="1.5281046297435834" />
-      <entry key="M30" value="3.941849907596645" />
-      <entry key="H1" value="10.476292557926154" />
-      <entry key="H2" value="22.751847773878687" />
-      <entry key="H4" value="37.654628596053335" />
-      <entry key="D1" value="61.25212010165199" />
-      <entry key="W1" value="66.98270666950197" />
+      <entry key="MS100" value="5.0585511757122896E-129" />
+      <entry key="MS500" value="2.191821768370838E-26" />
+      <entry key="S2" value="3.889889511510942E-7" />
+      <entry key="S5" value="0.003163707914250203" />
+      <entry key="S10" value="0.07331782150724149" />
+      <entry key="S30" value="0.7381417188215518" />
+      <entry key="S60" value="1.750155440868604" />
+      <entry key="M2" value="3.2831434925633705" />
+      <entry key="M5" value="5.922379368277312" />
+      <entry key="M10" value="8.224553233050434" />
+      <entry key="M15" value="9.645462324017364" />
+      <entry key="M30" value="12.776664310733407" />
+      <entry key="H1" value="19.066557333398183" />
+      <entry key="H2" value="31.27800014665019" />
+      <entry key="H4" value="47.167624987265604" />
+      <entry key="D1" value="74.02603544503174" />
+      <entry key="W1" value="80.7906382314042" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.5068842160480063E-6" />
-      <entry key="MS500" value="0.06848823540298066" />
-      <entry key="S2" value="0.511568734867216" />
-      <entry key="S5" value="0.7648241587343322" />
-      <entry key="S10" value="0.8745422566887964" />
-      <entry key="S30" value="0.9563115012474066" />
-      <entry key="S60" value="0.9849468446725065" />
-      <entry key="M2" value="1.1562002530129323" />
-      <entry key="M5" value="2.1296702871989917" />
-      <entry key="M10" value="3.9951544381195663" />
-      <entry key="M15" value="7.818633996613493" />
-      <entry key="M30" value="28.032757198853364" />
-      <entry key="H1" value="72.81610937338225" />
-      <entry key="H2" value="141.43834032484946" />
-      <entry key="H4" value="216.64171178765346" />
-      <entry key="D1" value="330.1255530816928" />
-      <entry key="W1" value="357.20539825038196" />
+      <entry key="MS100" value="0.9138314502294005" />
+      <entry key="MS500" value="0.9821395952633943" />
+      <entry key="S2" value="0.9957630002657527" />
+      <entry key="S5" value="1.0733967372714974" />
+      <entry key="S10" value="1.8842807914969169" />
+      <entry key="S30" value="9.811418767985879" />
+      <entry key="S60" value="21.90667522428837" />
+      <entry key="M2" value="38.8670943883219" />
+      <entry key="M5" value="65.19294599558494" />
+      <entry key="M10" value="85.8443901328738" />
+      <entry key="M15" value="98.57305663037623" />
+      <entry key="M30" value="126.52751077835777" />
+      <entry key="H1" value="174.5465133963325" />
+      <entry key="H2" value="249.135458858182" />
+      <entry key="H4" value="334.3881720918365" />
+      <entry key="D1" value="469.06829079454604" />
+      <entry key="W1" value="502.1159495849433" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "customColor": "",
-  "associatedIndex": 6
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 6
+}</component>
   <component name="ProjectId" id="3MCYKklJh8vBpnarPPcRSCw91mf" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "Device#class com.jetbrains.rider.plugins.unity.run.devices.UnityEditorDeviceKind#com.jetbrains.rider.plugins.unity.run.devices.UnityDevicesProvider#Unity Attach To: Attach to": "Unity Editor",
-    "DeviceKind#com.jetbrains.rider.plugins.unity.run.devices.UnityDevicesProvider": "Unity Editor",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.cidr.known.project.marker": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.readMode.enableVisualFormatting": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "Unity Attach To.Attach to.executor": "Debug",
-    "cidr.known.project.marker": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
-    "node.js.detected.package.eslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Device#class com.jetbrains.rider.plugins.unity.run.devices.UnityEditorDeviceKind#com.jetbrains.rider.plugins.unity.run.devices.UnityDevicesProvider#Unity Attach To: Attach to&quot;: &quot;Unity Editor&quot;,
+    &quot;DeviceKind#com.jetbrains.rider.plugins.unity.run.devices.UnityDevicesProvider&quot;: &quot;Unity Editor&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Unity Attach To.Attach to.executor&quot;: &quot;Debug&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected="Unity Attach To.Attach to">
     <configuration name="Start Unity" type="RunUnityExe" factoryName="Unity Executable">
       <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Unity.exe" />
@@ -191,6 +181,7 @@
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="UnityCheckinConfiguration" checkUnsavedScenes="true" />
   <component name="UnityProjectConfiguration" hasMinimizedUI="true" />
   <component name="UnityProjectDiscoverer">
     <option name="hasUnityReference" value="true" />
