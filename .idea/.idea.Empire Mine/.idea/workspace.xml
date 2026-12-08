@@ -12,7 +12,10 @@
   <component name="ChangeListManager">
     <list default="true" id="16bdc913-0e60-4b67-a2cf-815ac36d7b44" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Empire Mine/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Empire Mine/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/_Scripts/QRManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Scripts/QRManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Data/D_LocationInfo.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Data/D_LocationInfo.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Data/LocationData.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Data/LocationData.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_Prefabs/InformationDisplay.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Prefabs/InformationDisplay.prefab" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/_UI/InformationDisplay.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_UI/InformationDisplay.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -31,7 +34,9 @@
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.meta.xr.mrutilitykit@26f06c35cd18/Core/Scripts/MRUK.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.meta.xr.sdk.interaction@75f85e8aa6bd/Runtime/Scripts/Interaction/Models/Ray/RayInteractable.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.meta.xr.sdk.interaction@75f85e8aa6bd/Runtime/Scripts/Utils/AssertUtils.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.ugui@ff4f88904a57/Runtime/UGUI/EventSystem/UIElements/WorldDocumentRaycaster.cs" root0="SKIP_HIGHLIGHTING" />
   </component>
   <component name="McpProjectServerCommands">
@@ -42,60 +47,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000000000115" />
-      <entry key="S2" value="1.0003949167468478" />
-      <entry key="S5" value="1.0878638052287395" />
-      <entry key="S10" value="1.8893799299078435" />
-      <entry key="S30" value="9.245383690862942" />
-      <entry key="S60" value="20.326395732775453" />
-      <entry key="M2" value="35.72644816315106" />
-      <entry key="M5" value="59.36918198692034" />
-      <entry key="M10" value="77.68763548664096" />
-      <entry key="M15" value="88.98040683028643" />
-      <entry key="M30" value="113.784951503421" />
-      <entry key="H1" value="155.5037628541394" />
-      <entry key="H2" value="217.87552450838828" />
-      <entry key="H4" value="287.23352905941067" />
-      <entry key="D1" value="395.0455320731986" />
-      <entry key="W1" value="421.32581962129524" />
+      <entry key="MS500" value="1.0002602232703428" />
+      <entry key="S2" value="1.1379060339121851" />
+      <entry key="S5" value="1.6707687642053237" />
+      <entry key="S10" value="2.335620014293562" />
+      <entry key="S30" value="3.259156349406963" />
+      <entry key="S60" value="3.5988785112694432" />
+      <entry key="M2" value="3.7936438130697203" />
+      <entry key="M5" value="4.121001758945582" />
+      <entry key="M10" value="5.78593379841582" />
+      <entry key="M15" value="9.604898050849707" />
+      <entry key="M30" value="30.00430869441929" />
+      <entry key="H1" value="81.25320313647144" />
+      <entry key="H2" value="169.05834574618288" />
+      <entry key="H4" value="276.134375183744" />
+      <entry key="D1" value="461.0044593028444" />
+      <entry key="W1" value="509.2865832573762" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="5.0585511757122896E-129" />
-      <entry key="MS500" value="2.191821768370838E-26" />
-      <entry key="S2" value="3.889889511510942E-7" />
-      <entry key="S5" value="0.003163707914250203" />
-      <entry key="S10" value="0.07331782150724149" />
-      <entry key="S30" value="0.7381417188215518" />
-      <entry key="S60" value="1.750155440868604" />
-      <entry key="M2" value="3.2831434925633705" />
-      <entry key="M5" value="5.922379368277312" />
-      <entry key="M10" value="8.224553233050434" />
-      <entry key="M15" value="9.645462324017364" />
-      <entry key="M30" value="12.776664310733407" />
-      <entry key="H1" value="19.066557333398183" />
-      <entry key="H2" value="31.27800014665019" />
-      <entry key="H4" value="47.167624987265604" />
-      <entry key="D1" value="74.02603544503174" />
-      <entry key="W1" value="80.7906382314042" />
+      <entry key="MS100" value="1.220619706994591E-61" />
+      <entry key="MS500" value="6.566229765314786E-13" />
+      <entry key="S2" value="9.001792936488807E-4" />
+      <entry key="S5" value="0.06049668918085859" />
+      <entry key="S10" value="0.24596074723593317" />
+      <entry key="S30" value="0.6265493271647372" />
+      <entry key="S60" value="0.791558236049923" />
+      <entry key="M2" value="0.896750453326679" />
+      <entry key="M5" value="1.3812654157309359" />
+      <entry key="M10" value="3.2208676436190307" />
+      <entry key="M15" value="5.5910765566585185" />
+      <entry key="M30" value="12.461309357208698" />
+      <entry key="H1" value="23.04030264790295" />
+      <entry key="H2" value="38.96494398297914" />
+      <entry key="H4" value="59.93908819502189" />
+      <entry key="D1" value="99.98991751128926" />
+      <entry key="W1" value="110.9955592545361" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9138314502294005" />
-      <entry key="MS500" value="0.9821395952633943" />
-      <entry key="S2" value="0.9957630002657527" />
-      <entry key="S5" value="1.0733967372714974" />
-      <entry key="S10" value="1.8842807914969169" />
-      <entry key="S30" value="9.811418767985879" />
-      <entry key="S60" value="21.90667522428837" />
-      <entry key="M2" value="38.8670943883219" />
-      <entry key="M5" value="65.19294599558494" />
-      <entry key="M10" value="85.8443901328738" />
-      <entry key="M15" value="98.57305663037623" />
-      <entry key="M30" value="126.52751077835777" />
-      <entry key="H1" value="174.5465133963325" />
-      <entry key="H2" value="249.135458858182" />
-      <entry key="H4" value="334.3881720918365" />
-      <entry key="D1" value="469.06829079454604" />
-      <entry key="W1" value="502.1159495849433" />
+      <entry key="MS100" value="5.02680064250228E-5" />
+      <entry key="MS500" value="0.13823242502145913" />
+      <entry key="S2" value="0.7216025309003641" />
+      <entry key="S5" value="1.4819920616496134" />
+      <entry key="S10" value="2.4015245119099813" />
+      <entry key="S30" value="3.7960642623981293" />
+      <entry key="S60" value="4.339729879214835" />
+      <entry key="M2" value="4.66326801903398" />
+      <entry key="M5" value="5.4892995741923185" />
+      <entry key="M10" value="8.99505982525022" />
+      <entry key="M15" value="15.181952774261902" />
+      <entry key="M30" value="42.446676206772835" />
+      <entry key="H1" value="104.27280918410149" />
+      <entry key="H2" value="208.00421281334792" />
+      <entry key="H4" value="336.058353899511" />
+      <entry key="D1" value="560.9901285867103" />
+      <entry key="W1" value="620.2814682968161" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -207,6 +212,45 @@
           <properties exception="System.Threading.ThreadAbortException" breakIfHandledByOtherCode="false" displayValue="System.Threading.ThreadAbortException" />
           <option name="timeStamp" value="3" />
         </breakpoint>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/Assets/_Scripts/QRManager.cs</url>
+          <line>92</line>
+          <properties documentPath="C:\Users\razor\Documents\Unity Projects\Empire Mine\Assets\_Scripts\QRManager.cs" containingFunctionPresentation="Method 'InitInfoDisplay'">
+            <startOffsets>
+              <option value="3036" />
+            </startOffsets>
+            <endOffsets>
+              <option value="3104" />
+            </endOffsets>
+          </properties>
+          <option name="timeStamp" value="6" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/Assets/_UI/InformationDisplay.cs</url>
+          <line>29</line>
+          <properties documentPath="C:\Users\razor\Documents\Unity Projects\Empire Mine\Assets\_UI\InformationDisplay.cs" containingFunctionPresentation="Method 'Start'">
+            <startOffsets>
+              <option value="720" />
+            </startOffsets>
+            <endOffsets>
+              <option value="738" />
+            </endOffsets>
+          </properties>
+          <option name="timeStamp" value="7" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/Assets/_UI/InformationDisplay.cs</url>
+          <line>28</line>
+          <properties documentPath="C:\Users\razor\Documents\Unity Projects\Empire Mine\Assets\_UI\InformationDisplay.cs" containingFunctionPresentation="Method 'Start'">
+            <startOffsets>
+              <option value="706" />
+            </startOffsets>
+            <endOffsets>
+              <option value="707" />
+            </endOffsets>
+          </properties>
+          <option name="timeStamp" value="8" />
+        </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
   </component>

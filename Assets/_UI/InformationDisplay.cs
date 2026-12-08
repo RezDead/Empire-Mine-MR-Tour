@@ -8,10 +8,15 @@ namespace _UI
 {
     public class InformationDisplay : MonoBehaviour
     {
-        [Header("UI Refs")]
+        [Header("Display UI Refs")]
+        public Image titleImage;
         public TextMeshProUGUI title;
+        public Image bodyImage;
         public TextMeshProUGUI body;
         public Button contButton;
+        
+        [Header("QR UI Refs")]
+        public Button qrButton;
     
         [Header("Data")]
         [TextArea] public string titleText;
@@ -19,15 +24,23 @@ namespace _UI
         [SerializeField] private LocationData locationData;
         
         private bool _isSetup = false;
-
-        private void Start()
+        private void Awake()
         {
-            Initialize();
+            if (!Initialize())
+            {
+                Debug.LogError("Failed to initialize Information Display!");
+                Destroy(gameObject);
+            }
         }
 
         private bool Initialize()
         {
             var success = true;
+            if (titleImage == null)
+            {
+                Debug.LogWarning("Title Image Ref not set!");
+            }
+            
             if (title != null)
             {
                 title.text = titleText;
@@ -36,6 +49,11 @@ namespace _UI
             {
                 Debug.LogWarning("Title Ref not set!");
                 success = false;
+            }
+
+            if (bodyImage == null)
+            {
+                Debug.LogWarning("Body Image Ref not set!");
             }
 
             if (body != null)
@@ -50,7 +68,7 @@ namespace _UI
 
             if (contButton != null)
             {
-                contButton.onClick.AddListener(OnButtonClick);
+                contButton.onClick.AddListener(() => EnableDisplay(false));
             }
             else
             {
@@ -63,14 +81,28 @@ namespace _UI
                 Debug.LogWarning("Location Data not set!");
                 success = false;
             }
+
+            if (qrButton != null)
+            {
+                qrButton.onClick.AddListener(() => EnableDisplay(true));
+            }
+            else
+            {
+                Debug.LogWarning("QR Button Ref not set!");
+                success = false;
+            }
             
             _isSetup = success;
             return success;
         }
 
-        private void OnButtonClick()
+        private void EnableDisplay(bool enable)
         {
-            Destroy(transform.root.gameObject);
+            if (!_isSetup) return;
+            titleImage.gameObject.SetActive(enable);
+            bodyImage.gameObject.SetActive(enable);
+            contButton.gameObject.SetActive(enable);
+            qrButton.gameObject.SetActive(!enable);
         }
         
         public void UpdateInformationDisplay(string newTitle)
@@ -80,10 +112,10 @@ namespace _UI
             titleText = newTitle;
             title.text = newTitle;
             
-            SetBodyByTitle(titleText);
+            UpdateDisplayByTitle(titleText);
         }
 
-        private void SetBodyByTitle(string newTitle)
+        private void UpdateDisplayByTitle(string newTitle)
         {
             var success = false;
 
@@ -91,6 +123,7 @@ namespace _UI
             {
                 bodyText = data.body;
                 body.text = data.body;
+                qrButton.image.sprite = data.qrCode;
                 success = true;
                 break;
             }

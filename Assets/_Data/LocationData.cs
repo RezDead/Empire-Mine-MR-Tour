@@ -9,6 +9,7 @@ namespace _Data
         public string title;
         [TextArea(5, 15)]
         public string body;
+        public Sprite qrCode;
     }
 
     [CreateAssetMenu(fileName = "LocationInfo", menuName = "Data/Location Info")]
